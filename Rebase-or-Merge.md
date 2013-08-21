@@ -1,10 +1,10 @@
 # Git Merge vs. Git Rebase, or how not to make everyone else very angry with you
 
-Most people just stick to one or the other, based on preference, but you can actually create a giant mess in a few situations.
+Most people just stick to one or the other, based on preference, but you can actually create a giant mess in a few situations. 
 
-Step one - [read this](http://blog.experimentalworks.net/2009/03/merge-vs-rebase-a-deep-dive-into-the-mysteries-of-revision-control/). It's the best description I've run into so far.
+Step one - Read [Merge Vs Rebase](documents/MergeVsRebase.pdf) It's the best description I've run into so far.
 
-Step two - [read our default workflow](Git-Workflow). It's nice to understand what's going on, but you can pretty much stick to that and be fine even if you don't quite 'get' it (I'm not sure if anyone really 'gets' it, actually).
+Step two - Read about our [Default Workflow](Git-Workflow). It's nice to understand what's going on, but you can pretty much stick to that and be fine even if you don't quite 'get' it (I'm not sure if anyone really 'gets' it, actually).
 
 I think his golden rule goes too far. I have a theory than two people sharing a branch can safely rebase, so long as they never rebase that branch off master - they should both be rebasing their local feature branch off the shared feature branch. This seems identical to rebasing the shared master branch, which seems to work fine.
 
