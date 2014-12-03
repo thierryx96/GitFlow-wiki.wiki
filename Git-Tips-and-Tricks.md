@@ -10,3 +10,6 @@ Sick of Visual Studio closing editor windows on you when the project file change
 [How to set up WinMerge for merge](Diff-and-merge-tools) because lots of the merge tools out there are pretty average, and WinMerge wins.
 
 [Reverting pull requests](https://github.com/PacificEnv/EnviroSuite/wiki/Undoing-the-'oops'-merge) Because sometimes, no matter what QA we do we need to undo our work.
+
+
+[Git ssh authentication on Windows](https://github.com/PacificEnv/Team/wiki/Configuring-SSH-authentication-for-GIT-on-Windows)
